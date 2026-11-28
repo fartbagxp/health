@@ -1,7 +1,7 @@
 {
   "url": "http://wonder.cdc.gov/cancermort-v2022_SR.html",
   "final_url": "https://wonder.cdc.gov/cancermort-v2022_SR.html",
-  "page_title": "United States Cancer Statistics, 2018-2023 Mortality Single race Request",
+  "page_title": "United States Cancer Statistics, 2018-2023 Mortality Single race Archive Request",
   "forms": [
     {
       "id": "form_0",
@@ -2305,7 +2305,7 @@
         "name": "dataset_label",
         "id": "",
         "label": "",
-        "value": "United States Cancer Statistics, 2018-2023 Mortality Single race",
+        "value": "United States Cancer Statistics, 2018-2023 Mortality Single race Archive",
         "checked": null
       },
       {

@@ -4082,6 +4082,19 @@
     "has_email": true
   },
   {
+    "name": "Connecticut Children's Medical Center",
+    "county": "Connecticut Children's Medical",
+    "city": "Hartford",
+    "state": "CT",
+    "zip": "06106",
+    "address": "282 Washington Street, Hartford, CT 06106-3322 Hartford, CT 06106-3322",
+    "phone": "(860) 837-5279",
+    "website": "",
+    "facebook": "",
+    "twitter": "",
+    "has_email": true
+  },
+  {
     "name": "Connecticut River Area Health District",
     "county": "Connecticut River Area",
     "city": "Saybrook",
@@ -8196,7 +8209,7 @@
     "state": "IL",
     "zip": "61820",
     "address": "201 W Kenyon Rd Champaign, IL 61820-7892",
-    "phone": "(217) 531-5369",
+    "phone": "(217) 531-4273",
     "website": "http://www.c-uphd.org",
     "facebook": "",
     "twitter": "",
@@ -9314,7 +9327,7 @@
     "state": "IN",
     "zip": "46733",
     "address": "313 W Jefferson St Decatur, IN 46733",
-    "phone": "(260) 724-5327",
+    "phone": "(260) 724-5326",
     "website": "https://www.co.adams.in.us/181/Health-Department",
     "facebook": "",
     "twitter": "",
@@ -11700,12 +11713,12 @@
     "has_email": true
   },
   {
-    "name": "UnityPoint Health - Grinnell Public Health",
-    "county": "UnityPoint Health - Grinnell",
+    "name": "UnityPoint Health Grinnell Public Health (Poweshiek County)",
+    "county": "UnityPoint Health Grinnell Public Health (Poweshiek County)",
     "city": "Grinnell",
     "state": "IA",
     "zip": "50112",
-    "address": "306 4th Ave Grinnell, IA 50112",
+    "address": "210 4th Ave Grinnell, IA 50112",
     "phone": "(641) 236-2385",
     "website": "https://poweshiekcountyiowa.gov/public_health/",
     "facebook": "",
@@ -16984,7 +16997,7 @@
     "state": "MA",
     "zip": "02139",
     "address": "119 Windsor St Cambridge, MA 02139",
-    "phone": "(617) 665-3810",
+    "phone": "(617) 665-3826",
     "website": "http://www.cambridgepublichealth.org",
     "facebook": "",
     "twitter": "",
@@ -20209,7 +20222,7 @@
     "zip": "02554",
     "address": "131 Pleasant St Nantucket, MA 02554",
     "phone": "(508) 228-7200 (7322)",
-    "website": "https://www.nantucket-ma.gov/1567/Public-Health",
+    "website": "https://www.nantucket-ma.gov/2581/Health-Human-Services",
     "facebook": "",
     "twitter": "",
     "has_email": true
@@ -22303,6 +22316,19 @@
     "address": "816 Marin Avenue Suite 125 Crookston, MN 56716-1867",
     "phone": "(218) 281-3385",
     "website": "http://www.co.polk.mn.us/191/Public-Health",
+    "facebook": "",
+    "twitter": "",
+    "has_email": true
+  },
+  {
+    "name": "Prairie Lakes Community Health Board",
+    "county": "Prairie Lakes Community",
+    "city": "Falls",
+    "state": "MN",
+    "zip": "56537",
+    "address": "560 W Fir Ave Fergus Falls, MN 56537-1364",
+    "phone": "(218) 998-8338",
+    "website": "",
     "facebook": "",
     "twitter": "",
     "has_email": true
@@ -28087,7 +28113,7 @@
     "zip": "07801",
     "address": "37 N Sussex ST Dover, NJ 07801-4099",
     "phone": "(973) 366-2200 (1120)",
-    "website": "http://www.dover.nj.us",
+    "website": "https://www.dover.nj.us/cn/webpage.cfm?tpid=2381",
     "facebook": "",
     "twitter": "",
     "has_email": true
@@ -32221,7 +32247,7 @@
     "zip": "43793",
     "address": "118 Home Ave Woodsfield, OH 43793-1291",
     "phone": "(740) 472-1677",
-    "website": "https://www.co.monroe.mi.us/officials_and_departments/departments/health_department/index.php",
+    "website": "https://www.monroecountyohio.net/departments/health_department/index.php",
     "facebook": "https://www.facebook.com/MonroeCountyHealthyLiving",
     "twitter": "",
     "has_email": true
@@ -38643,7 +38669,7 @@
     "zip": "79761",
     "address": "221 N Texas Ave Odessa, TX 79761-5126",
     "phone": "(432) 498-4141 (2156)",
-    "website": "https://www.co.ector.tx.us/page/ector.Home#",
+    "website": "https://www.ectorcountytx.gov/274/Health-Department",
     "facebook": "",
     "twitter": "",
     "has_email": true

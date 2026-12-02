@@ -1,6 +1,6 @@
 {
   "generated_states": 51,
-  "generated_locals": 3417,
+  "generated_locals": 3419,
   "states": {
     "AL": {
       "name": "Alabama",
@@ -351,7 +351,7 @@
     "CT": {
       "name": "Connecticut",
       "dept": "Department of Public Health",
-      "county_count": 63,
+      "county_count": 64,
       "counties": [
         "Aspetuck",
         "Bethel",
@@ -362,6 +362,7 @@
         "Chatham",
         "Chesprocott",
         "City of Stamford",
+        "Connecticut Children's Medical",
         "Connecticut River Area",
         "Cromwell",
         "Danbury",
@@ -1010,7 +1011,7 @@
         "Tama County Public Health and Home Care",
         "Taylor",
         "Trinity Muscatine",
-        "UnityPoint Health - Grinnell",
+        "UnityPoint Health Grinnell Public Health (Poweshiek County)",
         "Van Buren",
         "Veterans Memorial Hospital Community And Home Care",
         "Wapello",
@@ -1820,7 +1821,7 @@
     "MN": {
       "name": "Minnesota",
       "dept": "Department of Health",
-      "county_count": 82,
+      "county_count": 83,
       "counties": [
         "Aitkin",
         "Anoka County Public Health and Environmental",
@@ -1881,6 +1882,7 @@
         "Otter Tail",
         "Pine",
         "Polk",
+        "Prairie Lakes Community",
         "Quin County Community",
         "Red Lake Comprehensive",
         "Renville",

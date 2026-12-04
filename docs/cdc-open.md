@@ -175,6 +175,34 @@ Weekly provisional case counts from the National Notifiable Diseases Surveillanc
 | `nndss_sti_gonorrhea` | NNDSS Table 1M: Gonorrhea        | `vx8v-gfyf` | 2014–present |
 | `nndss_sti_syphilis`  | NNDSS Table 1HH: Syphilis        | `6ie8-bpiy` | 2014–present |
 
+### Lyme Disease (public use, 1992–present)
+
+CDC WONDER's NNDSS annual summary (D130) stops at 2023 and the weekly NNDSS table
+(`x9gk-5huc`) has no Lyme rows, so Lyme comes from CDC's finalized public-use data,
+published as one Socrata dataset per era. The bulk downloader archives each era raw
+(county FIPS × case status × sex × age group):
+
+| Key              | ID          | Years     |
+| ---------------- | ----------- | --------- |
+| `lyme_1992_2007` | `84rx-ksgd` | 1992–2007 |
+| `lyme_2008_2021` | `qtbi-xd4i` | 2008–2021 |
+| `lyme_2022_2023` | `x5j9-wybp` | 2022–2023 |
+
+`fetch_lyme.py` finds every era through the data.cdc.gov catalog (so a new
+"2024–…" dataset is picked up automatically; it prints a note to add it above),
+sums cases server-side, and writes:
+
+- `data/raw/cdc_open/lyme_cases_by_year.csv`: `year, case_status, cases` (Confirmed / Probable / Total)
+- `data/raw/cdc_open/lyme_cases_by_state.csv`: `year, state, case_status, cases` (includes `Suppressed`/`Unknown` so states sum to the national total)
+
+Caveats: there's no probable category before 2008, and the 2022 case-definition
+revision lets high-incidence states report on lab evidence alone as *probable*, so
+totals jump and confirmed counts drop from 2022 on. Treat 2022 as a series break.
+
+```bash
+uv run python -m cdc_open.fetch_lyme
+```
+
 ### Flu Vaccine Effectiveness (scraped)
 
 CDC publishes seasonal flu vaccine effectiveness (VE) from the U.S. Flu VE Network

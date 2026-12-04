@@ -61,7 +61,7 @@ class TestDatasets:
     def test_dataset_count(self):
         # Bump alongside any registry change -- this and the CLI's `list`
         # assertion below are the only two places the count is pinned.
-        assert len(DATASETS) == 69
+        assert len(DATASETS) == 72
 
 
 # =============================================================================
@@ -579,3 +579,56 @@ def test_parse_ve_table_missing_raises():
 
     with pytest.raises(ValueError):
         parse_ve_table("<table><tr><td>nothing</td></tr></table>")
+
+
+# =============================================================================
+# Lyme disease rollup
+# =============================================================================
+
+
+def _lyme_row(year, state, status, cases):
+    return {"year": str(year), "state": state, "case_status": status, "cases": cases}
+
+
+def test_lyme_rollup_national_and_state_totals():
+    from cdc_open.fetch_lyme import rollup
+
+    rows = [
+        _lyme_row(2007, "CT", "Confirmed", "100"),
+        _lyme_row(2007, "Suppressed", "Confirmed", "5"),
+        _lyme_row(2008, "CT", "Confirmed", "80.0"),
+        _lyme_row(2008, "CT", "Probable", "20"),
+        # Same key from a second era dataset must be summed, not overwritten.
+        _lyme_row(2008, "CT", "probable", "1"),
+    ]
+    by_year, by_state = rollup(rows)
+
+    nat = {(r["year"], r["case_status"]): r["cases"] for r in by_year}
+    assert nat == {
+        (2007, "Confirmed"): 105,
+        (2007, "Total"): 105,
+        (2008, "Confirmed"): 80,
+        (2008, "Probable"): 21,
+        (2008, "Total"): 101,
+    }
+    st = {(r["year"], r["state"], r["case_status"]): r["cases"] for r in by_state}
+    assert st[(2007, "Suppressed", "Total")] == 5
+    assert st[(2008, "CT", "Total")] == 101
+    # State rows sum to the national total.
+    assert sum(n for (y, _, s), n in st.items() if y == 2007 and s == "Total") == 105
+
+
+def test_lyme_rollup_rejects_year_gap_and_bad_status():
+    from cdc_open.fetch_lyme import rollup
+
+    with pytest.raises(ValueError, match="missing years"):
+        rollup(
+            [
+                _lyme_row(2020, "CT", "Confirmed", "1"),
+                _lyme_row(2022, "CT", "Confirmed", "1"),
+            ]
+        )
+    with pytest.raises(ValueError, match="case_status"):
+        rollup([_lyme_row(2020, "CT", "Suspect", "1")])
+    with pytest.raises(ValueError):
+        rollup([])

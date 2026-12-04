@@ -2,7 +2,7 @@
 
 Python SDK and CLI for [data.cdc.gov](https://data.cdc.gov) — U.S. public health statistics via the Socrata SODA API.
 
-69 datasets covering mortality, birth, COVID-19, flu, RSV, vaccination coverage, wastewater surveillance, injury, disability, nutrition, chronic disease, and county/city health indicators.
+72 datasets covering mortality, birth, COVID-19, flu, RSV, vaccination coverage, wastewater surveillance, injury, disability, nutrition, chronic disease, and county/city health indicators.
 
 Not every collected dataset is wired into a chart yet. `list --uncharted` shows what's fetched but unused — the backlog for new series.
 

@@ -3,6 +3,13 @@ Tick-Borne Disease Cases by Year and Disease (2016–2023)
 
 Source: CDC WONDER — NNDSS Annual Summary Data (D130)
 
+The query asks for all years, so this picks up 2024+ once CDC loads it
+(as of Dec 2026 D130 still ends at 2023). The weekly workflow re-runs it.
+There's no substitute for the non-Lyme diseases: NNDSS weekly (x9gk-5huc)
+counts are a small fraction of the final annual totals (e.g. tularemia ~15
+vs ~200/yr) and drop spotted fever entirely. Lyme has a longer, finalized
+series (1992+) via cdc_open.fetch_lyme, which the Lyme chart uses instead.
+
 Diseases covered:
   Babesiosis (Total, Confirmed, Probable)
   Ehrlichiosis and Anaplasmosis (Anaplasma phagocytophilum, Ehrlichia

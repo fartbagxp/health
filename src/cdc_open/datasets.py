@@ -1323,6 +1323,73 @@ DATASETS: dict[str, Dataset] = {
             "confidence_interval",
         ],
     ),
+    # ── Lyme disease public use data (NNDSS annual, finalized) ───────────────
+    # CDC WONDER's NNDSS annual summary (D130) only covers 2016–2023, and the
+    # weekly NNDSS table (x9gk-5huc) carries no Lyme rows at all. These
+    # public-use files are the longest machine-readable Lyme series (1992+),
+    # split across one Socrata dataset per era. fetch_lyme.py rolls them up
+    # (and discovers any newer era CDC adds) for the chart.
+    "lyme_1992_2007": Dataset(
+        id="84rx-ksgd",
+        name="Lyme Disease Public Use Aggregated Data with Geography, 1992–2007",
+        description=(
+            "Annual Lyme disease case counts by state, county FIPS, case status, "
+            "sex, and age group (0-19/20+), finalized NNDSS data. Confirmed cases "
+            "only (no probable category before 2008). Small cells suppressed."
+        ),
+        years="1992–2007",
+        key_columns=[
+            "year",
+            "state",
+            "fips",
+            "case_status",
+            "sex",
+            "age_cat_yrs",
+            "frequency",
+        ],
+        charted=True,
+    ),
+    "lyme_2008_2021": Dataset(
+        id="qtbi-xd4i",
+        name="Lyme Disease Public Use Aggregated Data with Geography, 2008–2021",
+        description=(
+            "Annual Lyme disease case counts by state, county FIPS, case status "
+            "(confirmed/probable), sex, and age group, finalized NNDSS data. "
+            "Small cells suppressed."
+        ),
+        years="2008–2021",
+        key_columns=[
+            "year",
+            "state",
+            "fips",
+            "case_status",
+            "sex",
+            "age_cat_yrs",
+            "frequency",
+        ],
+        charted=True,
+    ),
+    "lyme_2022_2023": Dataset(
+        id="x5j9-wybp",
+        name="Lyme Disease Public Use Aggregated Data with Geography, 2022–2023",
+        description=(
+            "Annual Lyme disease case counts by state, county FIPS, case status, "
+            "sex, and age group, finalized NNDSS data under the revised 2022 "
+            "surveillance case definition (high-incidence states report most "
+            "cases as probable on lab evidence alone). Small cells suppressed."
+        ),
+        years="2022–2023",
+        key_columns=[
+            "year",
+            "state",
+            "fips",
+            "case_status",
+            "sex",
+            "age_cat_yrs",
+            "frequency",
+        ],
+        charted=True,
+    ),
 }
 
 # ── Multi-source composite datasets ───────────────────────────────────────────

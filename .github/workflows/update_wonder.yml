@@ -25,7 +25,7 @@ jobs:
           persist-credentials: true
 
       - name: Install the latest version of uv
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: "latest"
 
@@ -48,6 +48,11 @@ jobs:
         continue-on-error: true # best effort, we can use the previous catalog data
         run: |
           uv run python -m wonder.scrape.catalog
+
+      - name: Refresh tick-borne disease annual counts (NNDSS D130)
+        continue-on-error: true # best effort; WONDER is flaky and D130 updates rarely
+        run: |
+          uv run python src/wonder/queries/fetch_tick_borne_diseases.py
 
       - name: Commit and push changes
         if: github.ref == 'refs/heads/main'

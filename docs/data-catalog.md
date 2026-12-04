@@ -99,7 +99,7 @@ commit a CSV.
 | `drug-deaths-by-year.csv` / `-by-month.csv` | Drug overdose deaths by type | 1999-2024 |
 | `fentanyl-deaths-by-month.csv` | (component of overdose series) | 1999-2024 |
 | `maternal-mortality-by-year.csv` / `-by-state-year.csv` | U.S. Maternal Mortality | 1999-present |
-| `tick-borne-diseases-by-year.csv` | Lyme Disease Cases | 2016-present |
+| `tick-borne-diseases-by-year.csv` | (collected; Lyme chart moved to `cdc_open` `lyme_cases_by_year.csv`, 1992-2023) | 2016-2023 |
 | `obesity-diabetes-deaths-by-year.csv` | (collected) | 1999-2024 |
 
 Exploration-only in `pulse-code` (no archive yet): cancer and AIDS by state, fetal

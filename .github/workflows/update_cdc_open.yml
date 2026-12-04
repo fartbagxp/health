@@ -26,7 +26,7 @@ jobs:
           persist-credentials: true
 
       - name: Install the latest version of uv
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: "latest"
 
@@ -47,6 +47,12 @@ jobs:
           CDC_DATA_APP_TOKEN: ${{ secrets.CDC_DATA_APP_TOKEN }}
         run: |
           uv run python -m cdc_open.fetch_epidemic_trends
+
+      - name: Roll up Lyme disease public use data (1992-present, national + state)
+        env:
+          CDC_DATA_APP_TOKEN: ${{ secrets.CDC_DATA_APP_TOKEN }}
+        run: |
+          uv run python -m cdc_open.fetch_lyme
 
       - name: Scrape CDC flu vaccine effectiveness by season
         run: |

@@ -1,0 +1,47 @@
+name: Update NCES Data
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "src/nces/**.py"
+      - ".github/workflows/update_nces.yml"
+  schedule:
+    - cron: "0 17 1 * *" # 17:00 UTC on the 1st of each month; the Digest updates ~yearly
+  workflow_dispatch:
+
+jobs:
+  update-nces-data:
+    runs-on: ubuntu-latest
+    environment:
+      name: prod
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Install the latest version of uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "latest"
+
+      - name: Fetch public school enrollment by grade (Digest Table 203.10)
+        run: |
+          uv run python -m nces enrollment
+
+      - name: Commit and push changes
+        run: |
+          git status
+          git config --local user.email "noreply@github.com"
+          git config --local user.name "github-actions[bot]"
+
+          git add data/raw/nces/
+          if ! git diff-index --quiet HEAD; then
+            git commit -m "Update of NCES data on $(date +'%Y-%m-%d')"
+            git pull --rebase origin main
+            git push -u origin main
+          fi

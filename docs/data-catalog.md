@@ -56,6 +56,7 @@ only small derived slices tracked here (see section 10).
 | 8 | **NIS** (immunization) | `nis` | CDC FTP fixed-width `.dat` | NIS-Child + NIS-Teen | ❌ live-stream | on demand | live |
 | 9 | **EPHT** (environmental tracking) | `epht` | ephtracking.cdc.gov REST/JSON | 867 measures; 8 curated for state-level archive | 🚧 discovery ✅, archive pending token | not yet scheduled | live |
 | 10 | **CDC PLACES** | `places` | data.cdc.gov bulk export | 4 geographies x 49 measures, 2 families (~7.9M rows) | ✅ Dolt `fartbagxp/cdc-places` + `data/processed/places/` | 1st of month 17:00 | 2025 release + ACS 2017-2021 |
+| 11 | **NCES Digest of Education Statistics** | `nces` | HTML table scrape (nces.ed.gov) | Table 203.10, public enrollment by grade | ✅ `data/raw/nces/` | 1st of month 17:00 | fall 2024 (Digest 2025) |
 
 ### Who collects it, and how
 
@@ -93,6 +94,7 @@ commit a CSV.
 | Archived CSV | Charted as | Coverage |
 | ------------ | ---------- | -------- |
 | `births-by-year-1995-2002.csv` / `-2003-2006.csv` / `-2007-2024.csv` | U.S. Annual Births | 1995-2024 |
+| `births-by-year.csv` (`fetch_births_by_year.py`, merges D10/D27/D66) | (collected; for births vs. school enrollment) | 1995-2025 |
 | `mortality-total-by-year.csv` | U.S. Annual Deaths | 1979-2024 |
 | `mortality-top5-causes-by-year.csv` | Deaths: circulatory / cancer / respiratory | 1979-2024 |
 | `deaths-by-place-of-death.csv` | Deaths by place of death | 2018-2024 (monthly) |
@@ -300,6 +302,22 @@ chart payloads stay as committed CSVs. See [PLACES](places.md).
 > **`places_city` is not PLACES.** Despite the name, `dxpw-cm5u` in the
 > `cdc_open` registry is *500 Cities* 2019 GIS-format data — a different,
 > retired product. PLACES place-level data is `eav7-hnsx`, via Dolt.
+
+---
+
+## 11. NCES: public school enrollment (`data/raw/nces/`)
+
+Not a CDC source; added to pair school enrollment with births. `uv run python -m nces enrollment`
+scrapes [Digest Table 203.10](https://nces.ed.gov/programs/digest/d25/tables/dt25_203.10.asp)
+(Common Core of Data, 50 states + DC), probing for the newest Digest edition each run.
+
+| Archived CSV | Charted as | Coverage |
+| ------------ | ---------- | -------- |
+| `public-enrollment-by-grade.csv` | (collected; for births vs. school enrollment) | fall 1980, 1985, 1990-2024 |
+
+`year` is the fall of the school year (2024 = 2024-25). Counts are persons, but NCES publishes
+in thousands, so every value is a multiple of 1,000. Columns: `all_grades`, `prek`,
+`kindergarten`, `grade_1` … `grade_12`, ungraded, and the PK-8 / 9-12 subtotals.
 
 ---
 

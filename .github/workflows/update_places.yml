@@ -21,6 +21,9 @@ on:
     - cron: "0 17 1 * *" # At 17:00 UTC on the 1st of each month
   workflow_dispatch:
 
+# Nothing by default; each job asks for only what it uses.
+permissions: {}
+
 jobs:
   # One job per family/geography pair: the census-tract export is 694MB, so
   # keeping them apart bounds each runner's disk and lets a transient Socrata
@@ -40,6 +43,10 @@ jobs:
     timeout-minutes: 120
     environment:
       name: prod
+    # Read-only: checkout without persisted credentials, and the push goes to
+    # DoltHub with DOLTHUB_TOKEN, not to this repo.
+    permissions:
+      contents: read
     strategy:
       fail-fast: false
       max-parallel: 1
@@ -65,10 +72,14 @@ jobs:
           # then dumps everything at once. Matters here because the steps are
           # long enough that live output is the only sign it is still alive.
           PYTHONUNBUFFERED: "1"
+          # Via env rather than ${{ }} in the script, so no value is ever
+          # spliced into shell source (zizmor template-injection).
+          FAMILY: ${{ matrix.family }}
+          GEO: ${{ matrix.geo }}
         run: |
           uv run python -m places.sync \
-            --family ${{ matrix.family }} \
-            --geo ${{ matrix.geo }} \
+            --family "$FAMILY" \
+            --geo "$GEO" \
             --release 2025
 
   # The committed slices health-charts reads. Deliberately independent of the
@@ -80,6 +91,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: prod
+    # Write: commits the derived slices back to this repo.
     permissions:
       contents: write
     steps:

@@ -54,6 +54,11 @@ jobs:
         run: |
           uv run python src/wonder/queries/fetch_tick_borne_diseases.py
 
+      - name: Refresh U.S. annual births, 1995–latest (Natality D10/D27/D66)
+        continue-on-error: true # best effort; the script refuses to write partial data
+        run: |
+          uv run python src/wonder/queries/fetch_births_by_year.py
+
       - name: Commit and push changes
         if: github.ref == 'refs/heads/main'
         run: |

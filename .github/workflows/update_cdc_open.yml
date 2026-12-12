@@ -54,6 +54,12 @@ jobs:
         run: |
           uv run python -m cdc_open.fetch_lyme
 
+      - name: Snapshot year-to-date measles cases by state (NNDSS)
+        env:
+          CDC_DATA_APP_TOKEN: ${{ secrets.CDC_DATA_APP_TOKEN }}
+        run: |
+          uv run python -m cdc_open.fetch_measles_by_state
+
       - name: Scrape CDC flu vaccine effectiveness by season
         run: |
           uv run python -m cdc_open.fetch_flu_ve

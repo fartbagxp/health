@@ -6,8 +6,10 @@ health-charts' companion tool pulse-code already explores via `pulse cdc-open
 query nndss_measles`, but narrowed server-side to just the two measles labels
 ("Measles, Imported" / "Measles, Indigenous") and the last couple of years --
 the full table covers every notifiable disease back to 2014 and would be
-enormous (and mostly irrelevant) to pull down whole. `m2` in this feed is a
-year-to-date cumulative count, so the output here is just each state's latest
+enormous (and mostly irrelevant) to pull down whole. NNDSS weekly-table
+columns are m1 = current week, m2 = max weekly count over the previous 52
+weeks, m3 = current-year cumulative (YTD), m4 = prior-year cumulative. This
+uses `m3`, so the output here is just each state's latest
 cumulative total for the current year: one row per state (~55 rows), not a
 weekly time series, since a state choropleth only needs one value per state.
 
@@ -125,7 +127,7 @@ def fetch_measles_by_state(
     label_clause = " OR ".join(f"label='{label}'" for label in _LABELS)
     raw = _fetch(
         {
-            "$select": "states,year,week,label,m2",
+            "$select": "states,year,week,label,m3",
             "$where": f"({label_clause}) AND year >= '{min_year}'",
             "$limit": 50000,
         }
@@ -142,7 +144,7 @@ def fetch_measles_by_state(
             continue
         try:
             year, week = int(row.get("year", 0)), int(row.get("week", 0))
-            cases = float(row.get("m2") or 0)
+            cases = float(row.get("m3") or 0)
         except TypeError, ValueError:
             continue
         by_state_week[(state, year, week)] += cases

@@ -108,6 +108,20 @@ def _fetch_json_paginated(
     return rows
 
 
+def _drop_incomplete_rows(rows: list[dict], key_columns: list[str]) -> list[dict]:
+    """Drop rows missing a value in any of ``key_columns``.
+
+    CDC's WCMS measles feeds lead with a stray record ({"cases": 1} and no
+    year), likely a chart footnote placeholder, which otherwise lands in the
+    CSV as a bogus data point.
+    """
+    return [
+        row
+        for row in rows
+        if all(row.get(col) not in (None, "") for col in key_columns)
+    ]
+
+
 def _json_to_csv(rows: list[dict]) -> str:
     if not rows:
         return ""
@@ -201,6 +215,7 @@ def download_all(out_dir: Path = _OUT_DIR, page_size: int = _PAGE_SIZE) -> None:
                 if not isinstance(rows.get("data"), list):
                     raise TypeError(f"unexpected WCMS payload keys: {sorted(rows)}")
                 rows = rows["data"]
+            rows = _drop_incomplete_rows(rows, ds.key_columns)
             csv_text = _json_to_csv(rows)
             path = out_dir / f"{key}.csv"
             path.write_text(csv_text)

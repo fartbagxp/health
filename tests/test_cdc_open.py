@@ -509,6 +509,40 @@ class TestDownloadSkipsDisabledDatasets:
         assert (tmp_path / "enabled_one.csv").exists()
 
 
+class TestDownloadWcmsDropsIncompleteRows:
+    def test_placeholder_row_without_year_is_dropped(self, tmp_path):
+        from cdc_open.datasets import WcmsDataset
+
+        ds = WcmsDataset(
+            url="https://example.invalid/x.json",
+            name="n",
+            description="d",
+            years="y",
+            key_columns=["year", "cases"],
+        )
+        payload = {
+            "lastUpdated": "2026-12-10",
+            "data": [
+                {"cases": 1},
+                {"cases": 481530, "year": "1962"},
+                {"cases": 2289, "year": "2025"},
+            ],
+        }
+        resp = MagicMock()
+        resp.json.return_value = payload
+
+        with (
+            patch("cdc_open.download.DATASETS", {}),
+            patch("cdc_open.download.COMPOSITE_DATASETS", {}),
+            patch("cdc_open.download.WCMS_DATASETS", {"measles_x": ds}),
+            patch("cdc_open.download._fetch_with_retry", return_value=resp),
+        ):
+            download_all(out_dir=tmp_path)
+
+        rows = list(csv.DictReader((tmp_path / "measles_x.csv").open()))
+        assert [r["year"] for r in rows] == ["1962", "2025"]
+
+
 class TestAggregateSeries:
     def test_writes_weekly_csv_from_raw(self, tmp_path):
         raw_dir = tmp_path / "raw"

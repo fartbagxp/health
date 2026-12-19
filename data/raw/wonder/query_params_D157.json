@@ -1,7 +1,7 @@
 {
   "url": "http://wonder.cdc.gov/mcd-icd10-expanded.html",
   "final_url": "https://wonder.cdc.gov/controller/datarequest/D157",
-  "page_title": "Multiple Cause of Death, 2018-2024, Single Race Request Form",
+  "page_title": "Multiple Cause of Death, 2018-2025, Single Race Request Form",
   "forms": [
     {
       "id": "form_0",
@@ -12,7 +12,7 @@
     {
       "id": "wonderform",
       "name": "form",
-      "action": "/controller/datarequest/D157;jsessionid=EAB9A4C61C853997912B2B33B9A4",
+      "action": "/controller/datarequest/D157;jsessionid=341BBED0850A6A0A3EB4CFF04C9B",
       "method": "POST"
     }
   ],
@@ -1304,9 +1304,14 @@
             "value": "2024",
             "text": " 2024 ",
             "selected": false
+          },
+          {
+            "value": "2025",
+            "text": " 2025 ",
+            "selected": false
           }
         ],
-        "option_count": 8
+        "option_count": 9
       },
       {
         "type": "select",
@@ -3487,11 +3492,16 @@
           },
           {
             "value": "2024",
-            "text": "+ 2024  (2024 )  ",
+            "text": "+ 2024  (2024)  ",
+            "selected": false
+          },
+          {
+            "value": "2025",
+            "text": "+ 2025  (2025 )  ",
             "selected": false
           }
         ],
-        "option_count": 8
+        "option_count": 9
       },
       {
         "type": "select",
@@ -7640,7 +7650,7 @@
         "name": "dataset_label",
         "id": "",
         "label": "",
-        "value": "Multiple Cause of Death, 2018-2024, Single Race",
+        "value": "Multiple Cause of Death, 2018-2025, Single Race",
         "checked": null
       },
       {
@@ -7648,7 +7658,7 @@
         "name": "dataset_vintage",
         "id": "",
         "label": "",
-        "value": "2024",
+        "value": "2025",
         "checked": null
       },
       {

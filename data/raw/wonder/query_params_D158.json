@@ -1,7 +1,7 @@
 {
   "url": "http://wonder.cdc.gov/ucd-icd10-expanded.html",
   "final_url": "https://wonder.cdc.gov/controller/datarequest/D158",
-  "page_title": "Underlying Cause of Death, 2018-2024, Single Race Request Form",
+  "page_title": "Underlying Cause of Death, 2018-2025, Single Race Request Form",
   "forms": [
     {
       "id": "form_0",
@@ -12,7 +12,7 @@
     {
       "id": "wonderform",
       "name": "form",
-      "action": "/controller/datarequest/D158;jsessionid=F25C4C7B1BA21D137352DEC3DA6D",
+      "action": "/controller/datarequest/D158;jsessionid=9994829E49B298015C7F004D2174",
       "method": "POST"
     }
   ],
@@ -1129,9 +1129,14 @@
             "value": "2024",
             "text": " 2024 ",
             "selected": false
+          },
+          {
+            "value": "2025",
+            "text": " 2025 ",
+            "selected": false
           }
         ],
-        "option_count": 8
+        "option_count": 9
       },
       {
         "type": "select",
@@ -3312,11 +3317,16 @@
           },
           {
             "value": "2024",
-            "text": "+ 2024  (2024 )  ",
+            "text": "+ 2024  (2024)  ",
+            "selected": false
+          },
+          {
+            "value": "2025",
+            "text": "+ 2025  (2025 )  ",
             "selected": false
           }
         ],
-        "option_count": 8
+        "option_count": 9
       },
       {
         "type": "select",
@@ -5770,7 +5780,7 @@
         "name": "dataset_label",
         "id": "",
         "label": "",
-        "value": "Underlying Cause of Death, 2018-2024, Single Race",
+        "value": "Underlying Cause of Death, 2018-2025, Single Race",
         "checked": null
       },
       {
@@ -5778,7 +5788,7 @@
         "name": "dataset_vintage",
         "id": "",
         "label": "",
-        "value": "2024",
+        "value": "2025",
         "checked": null
       },
       {

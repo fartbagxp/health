@@ -12,7 +12,7 @@
     {
       "id": "wonderform",
       "name": "form",
-      "action": "/controller/datarequest/D176;jsessionid=860CEF222A28914ACB4F1CA2D59C",
+      "action": "/controller/datarequest/D176;jsessionid=AFE27E74C71AE38759FBD6C0A637",
       "method": "POST"
     }
   ],
@@ -4407,7 +4407,7 @@
           },
           {
             "value": "2025",
-            "text": "+ 2025  (2025 (provisional))  ",
+            "text": "+ 2025  (2025)  ",
             "selected": false
           },
           {
@@ -4467,7 +4467,7 @@
           },
           {
             "value": "2025",
-            "text": "+ 2025  (2025 (provisional))  ",
+            "text": "+ 2025  (2025)  ",
             "selected": false
           },
           {
@@ -8624,7 +8624,7 @@
         "name": "dataset_vintage",
         "id": "",
         "label": "",
-        "value": "December 5, 2026 as of December 13, 2026",
+        "value": "December 12, 2026 as of December 20, 2026",
         "checked": null
       },
       {

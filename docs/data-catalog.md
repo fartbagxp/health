@@ -216,6 +216,27 @@ scheduled run committing empty files before a token-backed verification pass
 confirms which curated measures return state-level data (some measures are
 county-only). The curated registry is a starting set, not a final one.
 
+**Rate limit (measured 2026-10-29, with a token).** A token does not lift the
+limit. The API allows about **60 requests per minute**, then rejects requests
+for **about a minute**:
+
+| Trial | Requests before 429 | Time to hit it | 429 cleared after |
+| ----- | ------------------- | -------------- | ----------------- |
+| 1     | 61                  | 8 s            | 63 s              |
+| 2     | 60                  | 7 s            | 63 s              |
+| 3     | 60                  | 12 s           | 53 s              |
+
+Recovery was checked every 10 s, so each "cleared" figure is accurate to within
+10 s. Two things to know before relying on retries:
+
+- **The 429 is in the body, not the status line.** The response is HTTP 200 with
+  a JSON body of `{"code": 429, "status": "Too Many Requests", "message": "User
+  has requested too many queries for their time frame", ...}`. Check
+  `payload["code"]`, not `resp.status_code`.
+- **No `Retry-After` or `X-RateLimit-*` headers** are sent, so the client has to
+  pick its own wait. Sending at most one request per second avoids the limit,
+  and waiting 60 s recovers from it.
+
 ---
 
 ## 10. CDC PLACES (`data/processed/places/` + Dolt)
@@ -341,7 +362,7 @@ have been cut. **None** of the following are in the repo today.
 | Source | Agency | Status | API? | Verdict |
 | ------ | ------ | ------ | ---- | ------- |
 | **NCHS Rapid Surveys System (RSS)** | CDC/NCHS | Active (gender-identity items removed) | ✅ Socrata `p89x-xx88` | ✅ **Ingested** as `cdc_open` `rapid_surveys` (1.7 MB, enabled). Quarterly national health estimates. |
-| **Environmental Public Health Tracking (EPHT)** | CDC | Active (some elements removed) | ✅ REST/JSON `ephtracking.cdc.gov/apigateway/api/v1` | 🚧 **In progress**: `epht` module. Air/water quality, climate and health, childhood lead, asthma, cancer at national/state/county. API is rate-limited without a (free) `EPHT_API_TOKEN`. |
+| **Environmental Public Health Tracking (EPHT)** | CDC | Active (some elements removed) | ✅ REST/JSON `ephtracking.cdc.gov/apigateway/api/v1` | 🚧 **In progress**: `epht` module. Air/water quality, climate and health, childhood lead, asthma, cancer at national/state/county. API is rate-limited to about 60 requests per minute, even with a (free) `EPHT_API_TOKEN`. |
 | **Sudden Death in the Young Registry** | CDC | Active (SO/GI items removed) | Registry/limited | Niche; low priority. |
 | **PRAMS** (Pregnancy Risk Assessment) | CDC | **Partially terminated**: national weighting/publication ceased; states continue | Fragmented | Not a clean national source anymore. Skip. |
 | **DAWN** (Drug Abuse Warning Network) | SAMHSA | **Terminated (2025)** | Historical only | Not a live source. Historical archive only. |

@@ -13,9 +13,14 @@ The API is a discovery-then-fetch REST/JSON service. Endpoints used here:
 
 No API key is strictly required, but the server aggressively rate-limits
 unauthenticated ("non-token") requests with HTTP 429. Set EPHT_API_TOKEN (a free
-key from https://ephtracking.cdc.gov/apihelp) to raise the limit; the token is
-passed as an ``apiToken`` query parameter. Responses are cached in-process for
-24 hours, and 429s are retried with backoff.
+key from https://ephtracking.cdc.gov/apihelp); the token is passed as an
+``apiToken`` query parameter. Responses are cached in-process for 24 hours, and
+429s are retried with backoff.
+
+A token does not remove the limit: measured on 2026-10-29, a token allows about
+60 requests per minute, then requests are rejected for about a minute (cleared
+after 53-63s). The 429 arrives as HTTP 200 with ``{"code": 429}`` in the JSON
+body, and no Retry-After header is sent. See docs/data-catalog.md section 9.
 """
 
 from __future__ import annotations

@@ -3,10 +3,13 @@ CDC PLACES client -- streaming bulk export from data.cdc.gov.
 
 Two endpoints matter here, and picking the right one is the whole ballgame:
 
-  /api/views/{id}/rows.csv?accessType=DOWNLOAD
-      Streams the entire dataset over one connection. Measured: the 694MB
-      census-tract file in 94.6s, the 53MB county file in 7.4s. This is what
-      bulk ingest uses.
+  /api/v3/views/{id}/export.csv
+      Streams the entire dataset over one connection. Measured: the 868MB
+      census-tract file in 125s, the 63MB county file in 10s. This is what
+      bulk ingest uses. It replaced /api/views/{id}/rows.csv, which Socrata
+      retired in December 2026 (410 Gone). Unlike that endpoint it writes the
+      population columns with thousands separators ("16,945"); read_csv()
+      strips them.
 
   /resource/{id}.csv?$order=:id&$limit=...&$offset=...
       Paged SoQL, the approach cdc_open.download uses. One 50,000-row page of
@@ -35,6 +38,8 @@ _TIMEOUT = (30, 300)  # (connect, read) -- read timeout is per-chunk, not total
 _MAX_RETRIES = 3
 _RETRY_BACKOFF = [10, 30]  # seconds to wait before retry 2 and 3
 _CHUNK = 1 << 20  # 1MiB
+# Columns the v3 export formats with thousands separators.
+_GROUPED_COLUMNS = ("TotalPopulation", "TotalPop18plus")
 
 
 class PlacesClient:
@@ -65,14 +70,14 @@ class PlacesClient:
     def download(self, socrata_id: str, dest: Path) -> int:
         """Stream the full dataset export to `dest`. Returns bytes written.
 
-        Writes straight to disk in chunks; the tract export is 694MB and must
+        Writes straight to disk in chunks; the tract export is 868MB and must
         never be materialized as a string (which is what cdc_open.download's
         `_fetch_csv_paginated` does, and why it is not reused here).
         """
-        url = f"{BASE_URL}/api/views/{socrata_id}/rows.csv"
+        url = f"{BASE_URL}/api/v3/views/{socrata_id}/export.csv"
         dest.parent.mkdir(parents=True, exist_ok=True)
         tmp = dest.with_suffix(dest.suffix + ".part")
-        resp = self._get_with_retry(url, params={"accessType": "DOWNLOAD"}, stream=True)
+        resp = self._get_with_retry(url, stream=True)
         written = 0
         with tmp.open("wb") as f:
             for chunk in resp.iter_content(chunk_size=_CHUNK):
@@ -86,9 +91,17 @@ class PlacesClient:
 
     @staticmethod
     def read_csv(path: Path) -> Iterator[dict[str, str]]:
-        """Iterate a downloaded export row by row, never loading it whole."""
+        """Iterate a downloaded export row by row, never loading it whole.
+
+        Strips thousands separators from the population columns, so callers
+        always see plain digits.
+        """
         with path.open(newline="", encoding="utf-8") as f:
-            yield from csv.DictReader(f)
+            for row in csv.DictReader(f):
+                for column in _GROUPED_COLUMNS:
+                    if row.get(column):
+                        row[column] = row[column].replace(",", "")
+                yield row
 
     # ── internals ─────────────────────────────────────────────────────────────
 
@@ -118,4 +131,7 @@ class PlacesClient:
             except requests.RequestException as exc:
                 last_exc = exc
                 print(f"ERROR: {exc}")
+                # 410 means the endpoint was retired; waiting will not help.
+                if exc.response is not None and exc.response.status_code == 410:
+                    raise
         raise last_exc

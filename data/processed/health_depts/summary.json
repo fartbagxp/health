@@ -1,6 +1,6 @@
 {
   "generated_states": 51,
-  "generated_locals": 3419,
+  "generated_locals": 3418,
   "states": {
     "AL": {
       "name": "Alabama",
@@ -351,7 +351,7 @@
     "CT": {
       "name": "Connecticut",
       "dept": "Department of Public Health",
-      "county_count": 64,
+      "county_count": 63,
       "counties": [
         "Aspetuck",
         "Bethel",
@@ -362,7 +362,6 @@
         "Chatham",
         "Chesprocott",
         "City of Stamford",
-        "Connecticut Children's Medical",
         "Connecticut River Area",
         "Cromwell",
         "Danbury",
@@ -1754,7 +1753,7 @@
         "Winchendon",
         "Winchester",
         "Windsor",
-        "Winthrop Department of Public Health and Clinical",
+        "Winthrop",
         "Woburn",
         "Worcester",
         "Worthington",
@@ -2405,6 +2404,7 @@
         "Chaves County - Roswell",
         "Cibola",
         "Colfax",
+        "Crown Point Healthcare Facility",
         "Curry",
         "De Baca",
         "Dona Ana County - Anthony",
@@ -2426,7 +2426,6 @@
         "Los Alamos",
         "Luna",
         "McKinley",
-        "McKinley County - Crown Point Healthcare Facility",
         "Mora",
         "New Mexico",
         "Otero",
@@ -3561,7 +3560,7 @@
         "Port Gamble S'Klallam Tribal Health Clinic",
         "Public Health - Seattle and King",
         "Quinault Nation Tribal Health & Wellness",
-        "Samish Indian Nation",
+        "Samish Indian",
         "San Juan County Health and Community",
         "Skagit",
         "Skamania",

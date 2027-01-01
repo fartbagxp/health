@@ -26,7 +26,8 @@ and only small derived slices are committed under `data/processed/places/`.
 **Use the bulk export endpoint, not paged SoQL.** `cdc_open.download`'s
 `$offset` pagination took **435 seconds for a single 50,000-row page** of the
 tract dataset, and Socrata's `$offset` degrades as the offset grows. The export
-endpoint pulled the whole 694MB file in **94.6 seconds**. That is why
+endpoint (`/api/v3/views/{id}/export.csv`) pulled the whole 868MB file in
+**125 seconds**. That is why
 `client.py` does not reuse `_fetch_csv_paginated()`.
 
 **`$where` is silently ignored on the export endpoint.** Asking for one state

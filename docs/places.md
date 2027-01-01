@@ -327,9 +327,13 @@ import and merge jobs rather than transferring data.
 
 ## A note for anyone extending the fetch code
 
-Use the bulk export endpoint (`/api/views/{id}/rows.csv?accessType=DOWNLOAD`),
+Use the bulk export endpoint (`/api/v3/views/{id}/export.csv`),
 not paged SoQL. One 50,000-row page of the tract dataset via `$offset` took
-**435 seconds**; the entire 694 MB file via the export endpoint took **94.6**.
+**435 seconds**; the entire 868 MB file via the export endpoint took **125**.
+
+This replaced `/api/views/{id}/rows.csv`, which Socrata retired in December 2026
+(it now returns 410). The v3 export writes populations with thousands separators
+(`"16,945"`), which `PlacesClient.read_csv` strips.
 
 And `$where` is silently ignored on the export endpoint — a filtered request
 returned all 229,299 county rows, identical to unfiltered. It fails open, so

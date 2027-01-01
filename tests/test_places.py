@@ -13,9 +13,11 @@ import sys
 from pathlib import Path
 
 import pytest
+import requests
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
+from places.client import PlacesClient
 from places.datasets import (
     GEO_LEVELS,
     NMF_DATASETS,
@@ -76,6 +78,82 @@ class TestDatasets:
     def test_key_and_releases(self):
         assert key("tract", 2025) == "tract_2025"
         assert releases() == [2025]
+
+
+# =============================================================================
+# Client
+# =============================================================================
+
+
+class _FakeResponse:
+    def __init__(self, status: int, body: bytes = b""):
+        self.status_code = status
+        self.body = body
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise requests.HTTPError(str(self.status_code), response=self)
+
+    def iter_content(self, chunk_size):
+        yield self.body
+
+
+class TestClient:
+    @staticmethod
+    def _client(monkeypatch, responses):
+        """A client that replays `responses`, recording URLs requested."""
+        client = PlacesClient()
+        urls = []
+        replies = iter(responses)
+
+        def get(url, **kwargs):
+            urls.append(url)
+            return next(replies)
+
+        monkeypatch.setattr(client.session, "get", get)
+        monkeypatch.setattr("places.client.time.sleep", lambda s: None)
+        return client, urls
+
+    def test_download_uses_v3_export(self, monkeypatch, tmp_path):
+        client, urls = self._client(monkeypatch, [_FakeResponse(200, b"a\n1\n")])
+        dest = tmp_path / "county.csv"
+        assert client.download("swc5-untb", dest) == 4
+        assert dest.read_bytes() == b"a\n1\n"
+        assert urls == ["https://data.cdc.gov/api/v3/views/swc5-untb/export.csv"]
+
+    def test_gone_is_not_retried(self, monkeypatch, tmp_path):
+        client, urls = self._client(monkeypatch, [_FakeResponse(410)] * 3)
+        with pytest.raises(requests.HTTPError):
+            client.download("swc5-untb", tmp_path / "county.csv")
+        assert len(urls) == 1
+
+    def test_server_error_is_still_retried(self, monkeypatch, tmp_path):
+        client, urls = self._client(
+            monkeypatch, [_FakeResponse(503), _FakeResponse(200, b"ok")]
+        )
+        assert client.download("swc5-untb", tmp_path / "county.csv") == 2
+        assert len(urls) == 2
+
+    def test_read_csv_strips_population_separators_only(self, tmp_path):
+        path = tmp_path / "raw.csv"
+        path.write_text(
+            "Measure,TotalPopulation,TotalPop18plus\n"
+            '"Sleep, short","1,016,945","13,230"\n'
+            '"Sleep, short",,\n'
+        )
+        rows = list(PlacesClient.read_csv(path))
+        assert rows[0] == {
+            "Measure": "Sleep, short",
+            "TotalPopulation": "1016945",
+            "TotalPop18plus": "13230",
+        }
+        assert rows[1]["TotalPopulation"] == ""
+
+    def test_read_csv_without_18plus_column(self, tmp_path):
+        """Non-Medical Factors exports have no TotalPop18plus."""
+        path = tmp_path / "raw.csv"
+        path.write_text('TotalPopulation\n"17,165"\n')
+        assert list(PlacesClient.read_csv(path)) == [{"TotalPopulation": "17165"}]
 
 
 # =============================================================================
@@ -533,8 +611,6 @@ class TestAlreadyLoaded:
 class TestIntegration:
     @pytest.mark.integration
     def test_socrata_row_counts_still_match_registry(self):
-        import requests
-
         for ds in PLACES_DATASETS.values():
             resp = requests.get(
                 f"https://data.cdc.gov/resource/{ds.socrata_id}.json",
@@ -546,8 +622,6 @@ class TestIntegration:
 
     @pytest.mark.integration
     def test_nmf_socrata_row_counts_still_match_registry(self):
-        import requests
-
         for ds in NMF_DATASETS.values():
             resp = requests.get(
                 f"https://data.cdc.gov/resource/{ds.socrata_id}.json",
@@ -578,8 +652,6 @@ class TestIntegration:
 
     @pytest.mark.integration
     def test_metadata_exposes_rows_updated_at(self):
-        from places.client import PlacesClient
-
         ts = PlacesClient().rows_updated_at(dataset("county", 2025).socrata_id)
         assert ts > 0
 

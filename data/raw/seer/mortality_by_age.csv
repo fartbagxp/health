@@ -799,66 +799,6 @@ sex,sex_label,race,race_label,site,site_label,age_range,rate,rate_lower_ci,rate_
 3,Female,1,All Races / Ethnicities,623,HR-/HER2- Breast Cancer (Female only),217,41.453832,40.031186,42.914124,3206,0.732121,1,Observed SEER Incidence Rate,623,HR-/HER2-
 3,Female,1,All Races / Ethnicities,623,HR-/HER2- Breast Cancer (Female only),218,37.587249,35.871642,39.363706,1802,0.885448,1,Observed SEER Incidence Rate,623,HR-/HER2-
 3,Female,1,All Races / Ethnicities,623,HR-/HER2- Breast Cancer (Female only),219,27.222376,25.529968,28.997489,963,0.877228,1,Observed SEER Incidence Rate,623,HR-/HER2-
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),200,0.000000,,,0,,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),201,0.000000,,,0,,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),202,0.000000,,,0,,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),203,0.000000,,,0,,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),204,,,,,,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),205,0.346941,0.277124,0.428999,85,0.037631,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),206,2.041673,1.872310,2.222241,535,0.088269,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),207,5.557618,5.279803,5.846257,1499,0.143544,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),208,11.047597,10.647282,11.459111,2873,0.206110,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),209,18.199033,17.669860,18.740029,4478,0.271960,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),210,23.440206,22.823935,24.068901,5485,0.316499,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),211,26.025998,25.382413,26.681775,6205,0.330397,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),212,27.645124,26.987767,28.314448,6714,0.337386,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),213,28.289120,27.613996,28.976579,6665,0.346512,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),214,30.376026,29.626490,31.139730,6232,0.384784,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),215,30.572811,29.741615,31.421348,5127,0.426976,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),216,28.961111,27.997275,29.949662,3411,0.495877,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),217,27.502277,26.345791,28.696460,2127,0.596327,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),218,23.445098,22.094340,24.856834,1124,0.699308,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,620,HR+/HER2+ Breast Cancer (Female only),219,17.724226,16.363855,19.167513,627,0.707837,1,Observed SEER Incidence Rate,620,HR+/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),200,0.000000,,,0,,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),201,0.000000,,,0,,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),202,0.000000,,,0,,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),203,0.000000,,,0,,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),204,,,,,,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),205,0.097960,0.062764,0.145756,24,0.019996,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),206,0.767058,0.664675,0.880747,201,0.054104,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),207,2.187454,2.014485,2.371303,590,0.090056,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),208,4.245230,3.998474,4.503228,1104,0.127766,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),209,6.396891,6.084737,6.720907,1574,0.161237,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),210,9.397449,9.008736,9.798621,2199,0.200399,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),211,13.103178,12.647680,13.570888,3124,0.234434,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),212,14.320783,13.848758,14.804795,3478,0.242829,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),213,13.535484,13.069737,14.013590,3189,0.239688,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),214,12.619308,12.137850,13.114968,2589,0.248010,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),215,12.236280,11.712520,12.777427,2052,0.270122,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),216,12.158402,11.536754,12.804843,1432,0.321295,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),217,11.507770,10.764051,12.289335,890,0.385741,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),218,10.158152,9.275877,11.101718,487,0.460309,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,621,HR-/HER2+ Breast Cancer (Female only),219,6.586514,5.767880,7.488763,233,0.431496,1,Observed SEER Incidence Rate,621,HR-/HER2+
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,200,0.000000,,,0,,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,201,0.000000,,,0,,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,202,0.000000,,,0,,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,203,0.000000,,,0,,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,204,0.000000,,,0,,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,205,,,,,,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,206,0.298675,0.254840,0.347886,165,0.023251,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,207,1.201977,1.114388,1.294621,697,0.045528,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,208,2.295205,2.171270,2.424371,1282,0.064102,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,209,3.206507,3.056701,3.361755,1719,0.077338,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,210,3.845458,3.675618,4.021121,1926,0.087623,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,211,4.203581,4.029273,4.383489,2188,0.089866,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,212,4.275977,4.102657,4.454736,2291,0.089335,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,213,4.635552,4.456524,4.819928,2526,0.092232,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,214,4.839291,4.646764,5.037747,2379,0.099216,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,215,4.795204,4.585454,5.012075,1964,0.108202,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,216,5.270050,5.011090,5.538922,1552,0.133773,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,217,5.570599,5.240409,5.916143,1061,0.171018,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,218,6.416282,5.959829,6.898421,732,0.237152,,,,
-3,Female,1,All Races / Ethnicities,57,Cervix Uteri,219,6.869308,6.312559,7.462000,561,0.290022,,,,
 1,Both Sexes,1,All Races / Ethnicities,402,Chronic myeloproliferative disorders (CMD),200,,,,,,1,Observed SEER Incidence Rate,402,402
 1,Both Sexes,1,All Races / Ethnicities,402,Chronic myeloproliferative disorders (CMD),201,0.047179,0.027483,0.075538,17,0.011442,1,Observed SEER Incidence Rate,402,402
 1,Both Sexes,1,All Races / Ethnicities,402,Chronic myeloproliferative disorders (CMD),202,,,,,,1,Observed SEER Incidence Rate,402,402
@@ -2199,6 +2139,246 @@ sex,sex_label,race,race_label,site,site_label,age_range,rate,rate_lower_ci,rate_
 2,Male,1,All Races / Ethnicities,100,Acute Monocytic Leukemia (AML-M5),217,0.350909,0.260452,0.462630,50,0.049626,,,,
 2,Male,1,All Races / Ethnicities,100,Acute Monocytic Leukemia (AML-M5),218,0.297256,0.186288,0.450049,22,0.063375,,,,
 2,Male,1,All Races / Ethnicities,100,Acute Monocytic Leukemia (AML-M5),219,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),200,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),201,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),202,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),203,,,,,,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),204,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),205,,,,,,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),206,,,,,,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),207,,,,,,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),208,,,,,,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),209,0.040408,0.024682,0.062407,20,0.009035,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),210,0.085547,0.061116,0.116491,40,0.013526,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),211,0.144997,0.112816,0.183503,69,0.017455,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),212,0.366821,0.314628,0.425199,176,0.027650,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),213,0.772266,0.694011,0.856929,355,0.040987,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),214,1.587652,1.465221,1.717583,621,0.063710,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),215,2.889409,2.703900,3.084295,902,0.096206,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),216,5.100551,4.801804,5.413017,1087,0.154704,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),217,7.253537,6.804419,7.724511,971,0.232777,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),218,8.169021,7.548306,8.827170,640,0.322908,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),219,5.445753,4.829698,6.118613,283,0.323716,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),200,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),201,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),202,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),203,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),204,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),205,,,,,,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),206,,,,,,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),207,,,,,,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),208,,,,,,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),209,,,,,,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),210,0.081196,0.048885,0.126798,19,0.018627,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),211,0.100664,0.064497,0.149780,24,0.020548,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),212,0.181171,0.131639,0.243214,44,0.027312,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),213,0.466887,0.383724,0.562725,110,0.044515,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),214,0.960217,0.830805,1.104073,197,0.068412,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),215,1.645815,1.457356,1.851881,276,0.099066,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),216,3.065072,2.757008,3.398144,361,0.161319,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),217,4.422086,3.965786,4.916490,342,0.239119,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),218,5.506677,4.862393,6.212580,264,0.338912,1,Observed SEER Incidence Rate,418,418
+3,Female,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),219,3.985830,3.355104,4.700677,141,0.335667,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),200,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),201,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),202,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),203,,,,,,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),204,0.000000,,,0,,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),205,,,,,,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),206,,,,,,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),207,,,,,,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),208,,,,,,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),209,,,,,,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),210,0.089906,0.055653,0.137431,21,0.019619,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),211,0.189510,0.138230,0.253579,45,0.028250,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),212,0.557119,0.466137,0.660672,132,0.048491,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),213,1.093344,0.960713,1.239168,245,0.069851,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),214,2.279793,2.067929,2.507473,424,0.110716,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),215,4.332886,4.000068,4.686006,626,0.173176,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),216,7.615203,7.071266,8.189879,726,0.282626,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),217,11.127492,10.274766,12.032108,629,0.443682,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),218,12.367212,11.148605,13.682667,376,0.637790,1,Observed SEER Incidence Rate,418,418
+2,Male,1,All Races / Ethnicities,418,Chronic Myelomonocytic Leukemia (CMML),219,8.558449,7.208710,10.087523,142,0.718209,1,Observed SEER Incidence Rate,418,418
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,200,0.109737,0.067030,0.169480,20,0.024538,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,201,0.085679,0.066125,0.109205,65,0.010627,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,202,0.041400,0.029837,0.055961,42,0.006388,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,203,0.031071,0.021388,0.043636,33,0.005408,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,204,0.051080,0.038585,0.066331,56,0.006825,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,205,0.093370,0.076132,0.113345,102,0.009245,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,206,0.163984,0.141145,0.189467,184,0.012089,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,207,0.299405,0.268898,0.332425,351,0.015981,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,208,0.546695,0.504403,0.591586,617,0.022009,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,209,1.089804,1.028348,1.153973,1174,0.031806,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,210,2.126710,2.037280,2.219054,2127,0.046113,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,211,4.553959,4.425053,4.685667,4727,0.066236,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,212,10.137956,9.946898,10.331762,10715,0.097938,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,213,19.031636,18.770033,19.295973,20193,0.133929,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,214,29.230322,28.885380,29.578355,27424,0.176509,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,215,34.265119,33.851666,34.682362,26227,0.211581,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,216,39.577304,39.047354,40.112649,21283,0.271287,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,217,46.379203,45.650543,47.116580,15442,0.373225,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,218,52.840336,51.806556,53.889556,9939,0.530022,,,,
+1,Both Sexes,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,219,46.232420,45.029806,47.459020,5604,0.617586,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,200,,,,,,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,201,0.059309,0.037168,0.089794,22,0.012644,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,202,,,,,,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,203,,,,,,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,204,0.044821,0.028717,0.066690,24,0.009149,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,205,0.095305,0.070960,0.125308,51,0.013345,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,206,0.141192,0.111606,0.176214,78,0.015986,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,207,0.241430,0.203095,0.284897,140,0.020404,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,208,0.444002,0.390457,0.502839,248,0.028194,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,209,0.882302,0.804571,0.965516,473,0.040568,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,210,1.729058,1.615801,1.848160,866,0.058755,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,211,3.089286,2.940118,3.244060,1608,0.077039,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,212,5.916563,5.712374,6.126187,3170,0.105084,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,213,10.379527,10.110767,10.653623,5656,0.138013,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,214,15.925520,15.574683,16.282267,7829,0.179986,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,215,20.633541,20.195944,21.078231,8451,0.224450,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,216,26.778104,26.190311,27.375763,7886,0.301544,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,217,34.468414,33.639617,35.312470,6565,0.425406,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,218,40.697814,39.535508,41.885616,4643,0.597271,,,,
+3,Female,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,219,38.913836,37.572541,40.290783,3178,0.690282,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,200,,,,,,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,201,0.110910,0.080266,0.149395,43,0.016913,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,202,0.052049,0.034300,0.075729,27,0.010016,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,203,0.038608,0.023899,0.059017,21,0.008425,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,204,0.057055,0.039025,0.080545,32,0.010086,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,205,0.091512,0.068136,0.120321,51,0.012814,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,206,0.186090,0.152355,0.225070,106,0.018074,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,207,0.356150,0.309713,0.407586,211,0.024518,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,208,0.647319,0.582949,0.716856,369,0.033698,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,209,1.295364,1.201235,1.394910,701,0.048925,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,210,2.525608,2.388116,2.668951,1261,0.071122,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,211,6.027177,5.817492,6.242489,3119,0.107921,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,212,14.478011,14.153148,14.808448,7545,0.166678,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,213,28.166803,27.710765,28.628465,14537,0.233614,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,214,43.875662,43.263460,44.494361,19595,0.313437,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,215,49.955302,49.223601,50.695157,17776,0.374683,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,216,55.072000,54.143344,56.012590,13397,0.475802,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,217,62.300542,61.011197,63.610273,8877,0.661239,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,218,71.557713,69.643326,73.511389,5296,0.983291,,,,
+2,Male,1,All Races / Ethnicities,35,Liver and Intrahepatic Bile Duct,219,61.346233,58.929143,63.837013,2426,1.245496,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,200,0.000000,,,0,,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,201,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,202,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,203,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,204,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,205,0.063162,0.049143,0.079935,69,0.007603,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,206,0.161311,0.138666,0.186600,181,0.011990,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,207,0.350585,0.317507,0.386174,411,0.017293,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,208,0.879852,0.825971,0.936324,993,0.027921,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,209,2.558348,2.463716,2.655684,2756,0.048732,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,210,6.384129,6.228487,6.542678,6385,0.079895,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,211,15.720648,15.480358,15.963734,16318,0.123065,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,212,38.456113,38.083149,38.831820,40645,0.190748,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,213,76.056800,75.532940,76.583390,80698,0.267735,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,214,113.209941,112.530117,113.892855,106214,0.347371,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,215,153.667179,152.790224,154.547920,117619,0.448066,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,216,214.723103,213.486370,215.965223,115469,0.631896,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,217,267.817226,266.062241,269.580914,89170,0.896869,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,218,290.177928,287.748568,292.622697,54581,1.242063,,,,
+1,Both Sexes,1,All Races / Ethnicities,47,Lung and Bronchus,219,257.215277,254.368002,260.086474,31178,1.456708,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,200,0.000000,,,0,,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,201,,,,,,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,202,,,,,,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,203,,,,,,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,204,,,,,,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,205,0.057930,0.039361,0.082227,31,0.010404,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,206,0.162914,0.131002,0.200249,90,0.017172,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,207,0.284542,0.242782,0.331424,165,0.022151,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,208,0.750149,0.680032,0.825532,419,0.036647,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,209,2.264514,2.138906,2.395573,1214,0.064992,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,210,5.876003,5.665608,6.092213,2943,0.108314,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,211,14.750957,14.422833,15.084663,7678,0.168343,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,212,35.448990,34.946615,35.956780,18993,0.257221,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,213,68.067020,67.376052,68.763310,37091,0.353429,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,214,96.802104,95.934303,97.675802,47588,0.443747,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,215,129.482738,128.383039,130.589514,53033,0.562262,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,216,184.733607,183.184501,186.292555,54403,0.792016,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,217,230.804492,228.651906,232.972299,43960,1.100817,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,218,245.571822,242.704566,248.464500,28016,1.467153,,,,
+3,Female,1,All Races / Ethnicities,47,Lung and Bronchus,219,214.270994,211.107892,217.469627,17499,1.619782,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,200,0.000000,,,0,,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,201,,,,,,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,202,,,,,,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,203,,,,,,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,204,,,,,,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,205,0.068185,0.048252,0.093590,38,0.011061,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,206,0.159756,0.128626,0.196145,91,0.016747,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,207,0.415228,0.364956,0.470489,246,0.026473,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,208,1.006941,0.926240,1.092791,574,0.042028,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,209,2.849432,2.708969,2.995290,1542,0.072563,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,210,6.893848,6.665445,7.128081,3442,0.117504,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,211,16.695997,16.345781,17.051825,8640,0.179620,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,212,41.547765,40.996175,42.104922,21652,0.282357,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,213,84.492660,83.701468,85.289469,43607,0.404613,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,214,131.270967,130.210485,132.337939,58626,0.542155,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,215,181.503891,180.106759,182.909169,64586,0.714194,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,216,251.028350,249.041247,253.027367,61066,1.015834,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,217,317.292727,314.374615,320.231185,45210,1.492254,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,218,358.937059,354.633573,363.279734,26565,2.202233,,,,
+2,Male,1,All Races / Ethnicities,47,Lung and Bronchus,219,345.900713,340.128114,351.746713,13679,2.957496,,,,
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,200,,,,,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,201,0.000000,,,0,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,202,,,,,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,203,0.000000,,,0,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,204,,,,,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,205,0.059960,0.040454,0.085596,30,0.010947,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,206,0.221628,0.183448,0.265412,118,0.020402,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,207,0.581323,0.519179,0.648858,318,0.032599,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,208,1.269046,1.174691,1.368962,669,0.049064,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,209,3.024557,2.873265,3.181747,1497,0.078171,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,210,6.751839,6.518349,6.991557,3157,0.120166,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,211,14.485067,14.145110,14.831131,6893,0.174468,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,212,32.563786,32.055155,33.078464,15624,0.260518,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,213,59.777763,59.073041,60.488795,27479,0.360611,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,214,89.276688,88.342739,90.218051,34920,0.477750,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,215,116.220266,115.027415,117.422404,36281,0.610157,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,216,153.279300,151.621547,154.950658,32666,0.848077,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,217,162.311916,160.160816,164.484688,21728,1.101134,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,218,133.091223,130.548764,135.670748,10427,1.303376,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+1,Both Sexes,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,219,72.218769,69.926533,74.567007,3753,1.178856,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,200,,,,,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,201,0.000000,,,0,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,202,,,,,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,203,0.000000,,,0,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,204,,,,,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,205,0.065306,0.037328,0.106054,16,0.016326,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,206,0.297664,0.235291,0.371498,78,0.033703,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,207,0.656236,0.563117,0.760355,177,0.049325,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,208,1.372778,1.234053,1.522830,357,0.072655,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,209,3.381330,3.155443,3.619116,832,0.117226,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,210,7.696592,7.345198,8.060454,1801,0.181360,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,211,16.576107,16.063292,17.101128,3952,0.263678,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,212,35.933720,35.183721,36.695681,8727,0.384653,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,213,64.536546,63.514777,65.570633,15205,0.523374,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,214,91.181696,89.879685,92.497848,18707,0.666661,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,215,114.604811,112.990204,116.236720,19219,0.826680,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,216,150.553627,148.345727,152.786163,17732,1.130608,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,217,153.105061,150.359651,155.888011,11841,1.407004,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,218,120.959188,117.865767,124.113248,5799,1.588408,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+3,Female,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,219,61.624901,59.064900,64.267311,2180,1.319860,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,200,0.000000,,,0,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,201,0.000000,,,0,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,202,0.000000,,,0,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,203,0.000000,,,0,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,204,,,,,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,205,,,,,,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,206,0.147938,0.105689,0.201450,40,0.023391,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,207,0.508460,0.428000,0.599651,141,0.042820,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,208,1.168053,1.042026,1.305122,312,0.066128,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,209,2.671847,2.472607,2.882867,665,0.103609,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,210,5.805375,5.500457,6.122798,1356,0.157652,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,211,12.385560,11.941935,12.841450,2941,0.228385,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,212,29.109496,28.426509,29.804748,6897,0.350513,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,213,54.774337,53.809552,55.752077,12274,0.494406,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,214,87.175220,85.838453,88.527590,16213,0.684638,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,215,118.095371,116.329926,119.880900,17062,0.904102,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,216,156.646625,154.144219,159.179474,14934,1.281837,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,217,174.908618,171.477724,178.390889,9887,1.759053,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,218,152.221970,147.867609,156.672002,4628,2.237590,1,Observed SEER Incidence Rate,612,Adenocarcinoma
+2,Male,1,All Races / Ethnicities,612,Adenocarcinoma of the Lung and Bronchus,219,94.805925,90.178165,99.609610,1573,2.390402,1,Observed SEER Incidence Rate,612,Adenocarcinoma
 1,Both Sexes,1,All Races / Ethnicities,613,Large Cell Carcinoma of the Lung and Bronchus,200,0.000000,,,0,,1,Observed SEER Incidence Rate,613,Large Cell Carcinoma
 1,Both Sexes,1,All Races / Ethnicities,613,Large Cell Carcinoma of the Lung and Bronchus,201,0.000000,,,0,,1,Observed SEER Incidence Rate,613,Large Cell Carcinoma
 1,Both Sexes,1,All Races / Ethnicities,613,Large Cell Carcinoma of the Lung and Bronchus,202,0.000000,,,0,,1,Observed SEER Incidence Rate,613,Large Cell Carcinoma
@@ -2439,186 +2619,6 @@ sex,sex_label,race,race_label,site,site_label,age_range,rate,rate_lower_ci,rate_
 2,Male,1,All Races / Ethnicities,53,Melanoma of the Skin,217,25.188312,24.370916,26.026135,3589,0.420448,,,,
 2,Male,1,All Races / Ethnicities,53,Melanoma of the Skin,218,35.927485,34.574751,37.319581,2659,0.696735,,,,
 2,Male,1,All Races / Ethnicities,53,Melanoma of the Skin,219,50.498115,48.307364,52.762608,1997,1.130020,,,,
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,200,0.000000,,,0,,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,201,0.000000,,,0,,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,202,,,,,,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,203,,,,,,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,204,,,,,,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,205,,,,,,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,206,0.041320,0.025895,0.062559,22,0.008809,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,207,0.078606,0.056888,0.105882,43,0.011987,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,208,0.085361,0.062263,0.114220,45,0.012724,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,209,0.177796,0.142597,0.219049,88,0.018953,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,210,0.226700,0.185604,0.274188,106,0.022019,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,211,0.369849,0.317225,0.428709,176,0.027878,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,212,0.710717,0.637276,0.790300,341,0.038487,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,213,0.981104,0.892635,1.075969,451,0.046198,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,214,1.840756,1.708738,1.980266,720,0.068600,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,215,3.152083,2.958188,3.355349,984,0.100484,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,216,5.527552,5.216367,5.852450,1178,0.161049,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,217,7.627046,7.166327,8.109614,1021,0.238695,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,218,8.398774,7.769220,9.065757,658,0.327418,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,111,Mesothelioma,219,5.407267,4.793459,6.077885,281,0.322570,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,200,0.000000,,,0,,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,201,0.000000,,,0,,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,202,0.000000,,,0,,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,203,0.000000,,,0,,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,204,,,,,,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,205,,,,,,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,206,,,,,,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,207,0.077858,0.048195,0.119015,21,0.016990,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,208,0.096132,0.062212,0.141911,25,0.019226,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,209,0.150371,0.105875,0.207267,37,0.024720,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,210,0.260684,0.199402,0.334859,61,0.033377,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,211,0.331354,0.262336,0.412966,79,0.037280,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,212,0.605277,0.511387,0.711413,147,0.049922,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,213,0.666375,0.566215,0.779147,157,0.053182,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,214,1.130814,0.989974,1.286073,232,0.074241,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,215,1.699483,1.507883,1.908685,285,0.100668,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,216,2.606584,2.323132,2.915082,307,0.148765,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,217,2.883407,2.517355,3.287723,223,0.193087,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,218,3.483391,2.975102,4.053614,167,0.269552,1,Observed SEER Incidence Rate,111,111
-3,Female,1,All Races / Ethnicities,111,Mesothelioma,219,1.809171,1.393282,2.310271,64,0.226146,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,200,0.000000,,,0,,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,201,0.000000,,,0,,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,202,,,,,,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,203,,,,,,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,204,,,,,,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,205,,,,,,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,206,,,,,,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,207,0.079334,0.049718,0.120113,22,0.016914,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,208,0.074875,0.045735,0.115638,20,0.016742,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,209,0.204908,0.152567,0.269416,51,0.028692,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,210,0.192656,0.140524,0.257789,45,0.028719,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,211,0.408500,0.331266,0.498335,97,0.041476,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,212,0.818796,0.707626,0.942477,194,0.058786,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,213,1.312013,1.166311,1.470885,294,0.076518,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,214,2.623913,2.396244,2.867381,488,0.118778,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,215,4.838158,4.486093,5.210512,699,0.182995,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,216,9.136146,8.539402,9.763596,871,0.309566,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,217,14.117232,13.154613,15.131664,798,0.499744,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,218,16.149738,14.752666,17.643452,491,0.728827,1,Observed SEER Incidence Rate,111,111
-2,Male,1,All Races / Ethnicities,111,Mesothelioma,219,13.078757,11.396385,14.939540,217,0.887843,1,Observed SEER Incidence Rate,111,111
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),200,,,,,,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),201,0.072156,0.047135,0.105726,26,0.014151,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),202,0.058500,0.038872,0.084549,28,0.011055,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),203,0.071628,0.050167,0.099163,36,0.011938,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),204,0.090842,0.066507,0.121170,46,0.013393,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),205,0.085942,0.062197,0.115764,43,0.013106,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),206,0.148378,0.117472,0.184924,79,0.016693,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),207,0.186462,0.152037,0.226352,102,0.018462,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),208,0.252291,0.211238,0.298994,133,0.021876,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),209,0.422266,0.366955,0.483560,209,0.029208,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),210,0.782759,0.704611,0.867207,366,0.040915,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),211,1.319689,1.218480,1.427063,628,0.052661,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),212,2.492721,2.353434,2.638100,1196,0.072078,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),213,4.872891,4.673164,5.078959,2240,0.102958,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),214,9.620509,9.315555,9.932903,3763,0.156830,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),215,17.157072,16.700629,17.622829,5356,0.234435,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),216,29.763380,29.035376,30.505023,6343,0.373710,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),217,45.216956,44.084942,46.370685,6053,0.581187,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),218,56.927866,55.269260,58.623601,4460,0.852427,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),219,52.148378,50.203288,54.149525,2710,1.001742,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),200,,,,,,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),201,,,,,,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),202,,,,,,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),203,,,,,,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),204,0.096960,0.062124,0.144268,24,0.019791,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),205,0.085715,0.053058,0.131024,21,0.018704,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),206,0.160280,0.115516,0.216653,42,0.024731,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),207,0.181669,0.134400,0.240177,49,0.025952,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),208,0.261481,0.203050,0.331490,68,0.031709,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),209,0.512076,0.426573,0.609692,126,0.045619,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),210,0.760684,0.653037,0.881011,178,0.057015,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),211,1.317028,1.175368,1.471058,314,0.074324,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),212,2.202880,2.020146,2.397706,535,0.095238,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),213,4.163785,3.907271,4.432715,981,0.132939,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),214,7.506271,7.136011,7.890758,1540,0.191277,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),215,13.023409,12.482885,13.581316,2184,0.278675,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),216,21.022489,20.202509,21.867210,2476,0.422482,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),217,31.045118,29.815628,32.312290,2401,0.633573,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),218,39.360232,37.604165,41.177139,1887,0.906090,1,Observed SEER Incidence Rate,409,409
-3,Female,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),219,38.247014,36.235954,40.340641,1353,1.039797,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),200,,,,,,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),201,,,,,,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),202,0.073549,0.043590,0.116240,18,0.017335,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),203,0.081605,0.050514,0.124741,21,0.017807,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),204,0.084992,0.053264,0.128679,22,0.018120,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),205,0.086161,0.053996,0.130449,22,0.018369,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),206,0.136843,0.096350,0.188620,37,0.022496,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),207,0.191123,0.143164,0.249994,53,0.026252,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),208,0.243344,0.187808,0.310162,65,0.030183,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),209,0.333478,0.265613,0.413397,83,0.036604,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),210,0.804875,0.693929,0.928514,188,0.058701,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),211,1.322361,1.180127,1.477015,314,0.074625,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),212,2.789818,2.581165,3.010847,661,0.108511,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),213,5.618452,5.312350,5.937593,1259,0.158344,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),214,11.952785,11.461022,12.460222,2223,0.253512,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),215,21.955135,21.197669,22.732754,3172,0.389824,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),216,40.561972,39.293497,41.860972,3867,0.652276,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),217,64.606682,62.528121,66.736733,3652,1.069084,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),218,84.629889,81.391121,87.964489,2573,1.668414,1,Observed SEER Incidence Rate,409,409
-2,Male,1,All Races / Ethnicities,409,Myelodysplastic syndromes (MDS),219,81.787438,77.493244,86.257671,1357,2.220223,1,Observed SEER Incidence Rate,409,409
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,200,0.000000,,,0,,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,201,,,,,,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,202,0.000000,,,0,,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,203,,,,,,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,204,,,,,,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,205,,,,,,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,206,,,,,,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,207,0.021325,0.013800,0.031480,25,0.004265,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,208,0.086833,0.070495,0.105822,98,0.008771,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,209,0.247851,0.219011,0.279433,267,0.015168,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,210,0.645911,0.597056,0.697699,646,0.025413,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,211,1.354530,1.284645,1.427229,1406,0.036124,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,212,2.655832,2.558482,2.755938,2807,0.050127,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,213,4.453250,4.327168,4.582073,4725,0.064785,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,214,7.221245,7.050305,7.395282,6775,0.087731,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,215,12.377616,12.129615,12.629411,9474,0.127165,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,216,19.910454,19.535085,20.291223,10707,0.192418,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,217,30.821356,30.227880,31.423554,10262,0.304253,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,218,41.829939,40.910706,42.764619,7868,0.471579,,,,
-1,Both Sexes,1,All Races / Ethnicities,89,Myeloma,219,39.244758,38.137365,40.376145,4757,0.569003,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,200,0.000000,,,0,,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,201,,,,,,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,202,0.000000,,,0,,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,203,0.000000,,,0,,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,204,,,,,,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,205,,,,,,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,206,,,,,,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,207,,,,,,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,208,0.080564,0.058764,0.107802,45,0.012009,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,209,0.192129,0.156822,0.233012,103,0.018931,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,210,0.547069,0.484204,0.615830,274,0.033049,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,211,1.077792,0.990438,1.170785,561,0.045504,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,212,2.105326,1.984242,2.231865,1128,0.062685,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,213,3.532636,3.376572,3.694052,1925,0.080516,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,214,5.632618,5.424755,5.846405,2769,0.107040,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,215,9.675863,9.376933,9.981898,3963,0.153701,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,216,16.061429,15.606932,16.525803,4730,0.233535,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,217,25.049322,24.343521,25.770394,4771,0.362653,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,218,33.220916,32.171597,34.295744,3790,0.539624,,,,
-3,Female,1,All Races / Ethnicities,89,Myeloma,219,31.591471,30.384098,32.834521,2580,0.621956,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,200,0.000000,,,0,,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,201,0.000000,,,0,,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,202,0.000000,,,0,,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,203,,,,,,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,204,,,,,,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,205,,,,,,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,206,,,,,,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,207,,,,,,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,208,0.092975,0.069644,0.121614,53,0.012771,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,209,0.303052,0.258445,0.353147,164,0.023664,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,210,0.745064,0.671265,0.824760,372,0.038629,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,211,1.632883,1.524628,1.746797,845,0.056172,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,212,3.221813,3.069531,3.379694,1679,0.078627,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,213,5.425263,5.226153,5.630016,2800,0.102527,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,214,8.969936,8.694295,9.252092,4006,0.141720,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,215,15.487380,15.081154,15.901777,5511,0.208623,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,216,24.570079,23.951089,25.201018,5977,0.317808,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,217,38.536924,37.524294,39.569960,5491,0.520057,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,218,55.100520,53.422211,56.818143,4078,0.862843,,,,
-2,Male,1,All Races / Ethnicities,89,Myeloma,219,55.049773,52.761355,57.411909,2177,1.179848,,,,
 1,Both Sexes,1,All Races / Ethnicities,86,Non-Hodgkin Lymphoma,200,0.000000,,,0,,,,,
 1,Both Sexes,1,All Races / Ethnicities,86,Non-Hodgkin Lymphoma,201,0.035590,0.023454,0.051781,27,0.006849,,,,
 1,Both Sexes,1,All Races / Ethnicities,86,Non-Hodgkin Lymphoma,202,0.031543,0.021575,0.044529,32,0.005576,,,,
@@ -3119,6 +3119,206 @@ sex,sex_label,race,race_label,site,site_label,age_range,rate,rate_lower_ci,rate_
 3,Female,1,All Races / Ethnicities,61,Ovary,217,40.952571,40.048725,41.871671,7800,0.463696,,,,
 3,Female,1,All Races / Ethnicities,61,Ovary,218,44.677312,43.459106,45.921007,5097,0.625791,,,,
 3,Female,1,All Races / Ethnicities,61,Ovary,219,37.934255,36.610098,39.294067,3098,0.681539,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,200,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,201,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,202,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,203,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,204,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,205,0.019223,0.011899,0.029384,21,0.004194,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,206,0.055255,0.042364,0.070835,62,0.007017,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,207,0.204721,0.179638,0.232327,240,0.013214,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,208,0.557328,0.514619,0.602636,629,0.022222,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,209,1.632849,1.557426,1.710981,1759,0.038932,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,210,3.750488,3.631416,3.872471,3751,0.061237,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,211,7.939322,7.768824,8.112619,8241,0.087456,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,212,15.259446,15.024840,15.496797,16128,0.120156,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,213,25.908962,25.603581,26.217076,27490,0.156265,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,214,38.764497,38.367110,39.164975,36369,0.203267,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,215,55.082613,54.558068,55.610946,42161,0.268261,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,216,75.165824,74.434821,75.902217,40421,0.373866,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,217,95.158160,94.113202,96.211828,31683,0.534604,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,218,113.107774,111.592948,114.638023,21275,0.775456,,,,
+1,Both Sexes,1,All Races / Ethnicities,40,Pancreas,219,111.563352,109.690852,113.459799,13523,0.959367,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,200,,,,,,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,201,0.000000,,,0,,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,202,,,,,,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,203,,,,,,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,204,,,,,,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,205,,,,,,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,206,0.045253,0.029285,0.066803,25,0.009050,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,207,0.156929,0.126349,0.192674,91,0.016450,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,208,0.451163,0.397174,0.510443,252,0.028420,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,209,1.287079,1.192823,1.386803,690,0.048998,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,210,2.964956,2.816055,3.119686,1485,0.076940,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,211,6.422564,6.206674,6.644047,3343,0.111081,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,212,12.585296,12.286678,12.889338,6743,0.153262,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,213,21.768380,21.378383,22.163704,11862,0.199869,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,214,32.990176,32.484374,33.501882,16218,0.259051,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,215,47.283063,46.619441,47.953769,19366,0.339770,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,216,66.653235,65.724017,67.592305,19629,0.475742,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,217,87.706757,86.381717,89.047032,16705,0.678593,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,218,105.877428,103.997596,107.782708,12079,0.963358,,,,
+3,Female,1,All Races / Ethnicities,40,Pancreas,219,106.529381,104.302498,108.791834,8700,1.142114,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,200,0.000000,,,0,,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,201,,,,,,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,202,0.000000,,,0,,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,203,,,,,,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,204,,,,,,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,205,,,,,,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,206,0.064956,0.045735,0.089533,37,0.010678,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,207,0.251499,0.212739,0.295279,149,0.020603,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,208,0.661353,0.596271,0.731601,377,0.034061,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,209,1.975385,1.858728,2.097444,1069,0.060417,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,210,4.538483,4.353522,4.729282,2266,0.095341,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,211,9.464929,9.201697,9.733782,4898,0.135240,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,212,18.008765,17.646239,18.376864,9385,0.185894,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,213,30.280718,29.807809,30.759251,15628,0.242222,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,214,45.120616,44.499759,45.747970,20151,0.317853,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,215,64.060031,63.231094,64.897120,22795,0.424294,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,216,85.471153,84.313283,86.640949,20792,0.592749,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,217,105.118568,103.441773,106.815731,14978,0.858919,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,218,124.253160,121.726436,126.819129,9196,1.295710,,,,
+2,Male,1,All Races / Ethnicities,40,Pancreas,219,121.959144,118.541213,125.450620,4823,1.756126,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,200,0.000000,,,0,,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,201,,,,,,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,202,,,,,,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,203,,,,,,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,204,,,,,,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,205,,,,,,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,206,,,,,,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,207,,,,,,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,208,,,,,,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,209,0.179244,0.145355,0.218663,97,0.018199,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,210,0.698998,0.627578,0.776319,349,0.037416,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,211,2.539182,2.403730,2.680280,1314,0.070048,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,212,7.523960,7.290280,7.763224,3921,0.120156,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,213,19.242245,18.865635,19.624483,9931,0.193089,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,214,38.721196,38.146205,39.302683,17293,0.294451,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,215,68.480581,67.623430,69.345884,24368,0.438689,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,216,117.119980,115.763921,118.487961,28491,0.693868,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,217,207.928149,205.567153,210.309498,29627,1.208006,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,218,366.422515,362.074253,370.809964,27119,2.225078,,,,
+2,Male,1,All Races / Ethnicities,66,Prostate,219,626.687432,618.909120,634.539090,24783,3.980833,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,200,0.000000,,,0,,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,201,0.000000,,,0,,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,202,0.000000,,,0,,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,203,0.000000,,,0,,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,204,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,205,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,206,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,207,0.032414,0.022938,0.044491,38,0.005258,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,208,0.071770,0.056996,0.089204,81,0.007974,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,209,0.103967,0.085606,0.125100,112,0.009824,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,210,0.214970,0.187194,0.245707,215,0.014660,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,211,0.349711,0.314657,0.387603,363,0.018355,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,212,0.595125,0.549520,0.643507,629,0.023729,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,213,0.907614,0.851188,0.966798,963,0.029247,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,214,1.327003,1.254306,1.402815,1245,0.037608,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,215,1.970175,1.871980,2.072184,1508,0.050734,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,216,2.921390,2.778698,3.069509,1571,0.073705,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,217,3.829392,3.622056,4.045504,1275,0.107244,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,218,5.103805,4.786015,5.437150,960,0.164724,,,,
+1,Both Sexes,1,All Races / Ethnicities,19,Small Intestine,219,4.826189,4.442973,5.233615,585,0.199538,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,200,0.000000,,,0,,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,201,0.000000,,,0,,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,202,0.000000,,,0,,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,203,0.000000,,,0,,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,204,,,,,,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,205,0.000000,,,0,,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,206,,,,,,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,207,0.031041,0.018396,0.049058,18,0.007316,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,208,0.057290,0.039186,0.080877,32,0.010127,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,209,0.089535,0.066016,0.118711,48,0.012923,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,210,0.183687,0.148078,0.225276,92,0.019150,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,211,0.332367,0.284684,0.385752,173,0.025269,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,212,0.427411,0.373842,0.486501,229,0.028244,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,213,0.734054,0.663871,0.809637,400,0.036702,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,214,1.110657,1.019437,1.207848,546,0.047531,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,215,1.599215,1.479072,1.726517,655,0.062486,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,216,2.376955,2.204109,2.559755,700,0.089840,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,217,3.139697,2.893063,3.401736,598,0.128391,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,218,4.312583,3.939883,4.711037,492,0.194426,,,,
+3,Female,1,All Races / Ethnicities,19,Small Intestine,219,4.150972,3.720808,4.617223,339,0.225449,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,200,0.000000,,,0,,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,201,0.000000,,,0,,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,202,0.000000,,,0,,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,203,0.000000,,,0,,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,204,,,,,,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,205,,,,,,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,206,,,,,,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,207,0.033758,0.020620,0.052137,20,0.007548,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,208,0.085958,0.063592,0.113641,49,0.012279,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,209,0.118264,0.091077,0.151020,64,0.014783,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,210,0.246351,0.204742,0.293932,123,0.022212,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,211,0.367157,0.316804,0.423238,190,0.026636,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,212,0.767555,0.694169,0.846587,400,0.038377,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,213,1.090865,1.002606,1.184812,563,0.045974,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,214,1.565148,1.451255,1.685605,699,0.059199,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,215,2.397157,2.238967,2.563575,853,0.082077,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,216,3.580481,3.346615,3.826380,871,0.121319,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,217,4.751319,4.400107,5.123107,677,0.182608,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,218,6.323453,5.763455,6.923166,468,0.292301,,,,
+2,Male,1,All Races / Ethnicities,19,Small Intestine,219,6.220599,5.467476,7.048474,246,0.396610,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,200,,,,,,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,201,0.146314,0.120364,0.176200,111,0.013887,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,202,0.128143,0.107063,0.152160,130,0.011238,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,203,0.201496,0.175402,0.230377,214,0.013773,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,204,0.328372,0.295323,0.364107,360,0.017306,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,205,0.348765,0.314620,0.385605,381,0.017867,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,206,0.393029,0.357198,0.431480,441,0.018715,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,207,0.465741,0.427490,0.506497,546,0.019931,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,208,0.548467,0.506106,0.593428,619,0.022044,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,209,0.781614,0.729704,0.836241,842,0.026936,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,210,1.055856,0.993125,1.121510,1056,0.032491,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,211,1.377652,1.307165,1.450952,1430,0.036431,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,212,1.901753,1.819514,1.986752,2010,0.042418,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,213,2.546599,2.451474,2.644470,2702,0.048991,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,214,3.192270,3.078955,3.308688,2995,0.058331,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,215,4.244762,4.100045,4.393282,3249,0.074469,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,216,5.759099,5.558036,5.965577,3097,0.103486,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,217,7.505610,7.214191,7.805780,2499,0.150142,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,218,9.516470,9.080670,9.967780,1790,0.224931,,,,
+1,Both Sexes,1,All Races / Ethnicities,51,Soft Tissue including Heart,219,10.493868,9.925034,11.086805,1272,0.294233,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,200,,,,,,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,201,0.124010,0.090791,0.165412,46,0.018284,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,202,0.116995,0.088839,0.151243,58,0.015362,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,203,0.210367,0.172733,0.253766,109,0.020149,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,204,0.300675,0.256024,0.350874,161,0.023696,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,205,0.310208,0.264813,0.361153,166,0.024076,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,206,0.352980,0.305173,0.406152,195,0.025277,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,207,0.401808,0.351868,0.456850,233,0.026323,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,208,0.461905,0.407257,0.521843,258,0.028756,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,209,0.703230,0.634027,0.777926,377,0.036218,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,210,1.056203,0.968103,1.150165,529,0.045921,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,211,1.412080,1.311826,1.517963,735,0.052085,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,212,1.862691,1.748904,1.981937,998,0.058962,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,213,2.376500,2.248812,2.509550,1295,0.066039,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,214,2.872248,2.724370,3.026067,1412,0.076437,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,215,3.589078,3.407929,3.777357,1470,0.093610,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,216,4.675811,4.432076,4.929463,1377,0.126005,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,217,5.917121,5.576661,6.272929,1127,0.176257,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,218,7.319120,6.831037,7.832868,835,0.253288,,,,
+3,Female,1,All Races / Ethnicities,51,Soft Tissue including Heart,219,8.228476,7.618021,8.874831,672,0.317420,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,200,,,,,,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,201,0.167655,0.129392,0.213690,65,0.020795,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,202,0.138798,0.108601,0.174793,72,0.016357,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,203,0.193044,0.157891,0.233692,105,0.018839,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,204,0.354814,0.307227,0.407685,199,0.025152,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,205,0.385787,0.335939,0.440947,215,0.026310,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,206,0.431870,0.379583,0.489345,246,0.027535,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,207,0.528318,0.471404,0.590211,313,0.029862,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,208,0.633285,0.569635,0.702102,361,0.033330,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,209,0.859264,0.782929,0.941031,465,0.039847,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,210,1.055507,0.967303,1.149594,527,0.045978,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,211,1.343022,1.245017,1.446692,695,0.050943,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,212,1.941914,1.824099,2.065342,1012,0.061043,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,213,2.726194,2.585590,2.872457,1407,0.072679,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,214,3.544535,3.372056,3.723549,1583,0.089087,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,215,4.999464,4.769819,5.237308,1779,0.118531,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,216,7.070526,6.740291,7.412756,1720,0.170485,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,217,9.628967,9.126139,10.152293,1372,0.259957,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,218,12.903628,12.098114,13.748676,955,0.417551,,,,
+2,Male,1,All Races / Ethnicities,51,Soft Tissue including Heart,219,15.172193,13.982312,16.436267,600,0.619402,,,,
 1,Both Sexes,1,All Races / Ethnicities,18,Stomach,200,0.000000,,,0,,,,,
 1,Both Sexes,1,All Races / Ethnicities,18,Stomach,201,,,,,,,,,
 1,Both Sexes,1,All Races / Ethnicities,18,Stomach,202,0.000000,,,0,,,,,

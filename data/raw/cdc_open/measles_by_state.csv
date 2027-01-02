@@ -1,52 +1,52 @@
 state,state_fips,year,week,cases
-Wisconsin,55,2026,50,2360
-Pennsylvania,42,2026,50,1965
-South Carolina,45,2026,50,687
-Utah,49,2026,50,534
-New York,36,2026,50,500
-Ohio,39,2026,50,385
-Kentucky,21,2026,50,330
-Minnesota,27,2026,50,329
-Indiana,18,2026,50,306
-Virginia,51,2026,50,257
-Texas,48,2026,50,178
-Florida,12,2026,50,150
-Arizona,04,2026,50,123
-Maryland,24,2026,50,66
-California,06,2026,50,62
-Michigan,26,2026,50,61
-Oregon,41,2026,50,60
-Washington,53,2026,50,58
-Kansas,20,2026,50,40
-Colorado,08,2026,50,27
-North Carolina,37,2026,50,20
-New Mexico,35,2026,50,17
-Vermont,50,2026,50,16
-Georgia,13,2026,50,13
-Montana,30,2026,50,12
-North Dakota,38,2026,50,11
-South Dakota,46,2026,50,11
-Tennessee,47,2026,50,9
-New York City,36,2026,50,8
-West Virginia,54,2026,50,6
-Maine,23,2026,50,5
-Idaho,16,2026,50,4
-Illinois,17,2026,50,4
-Alabama,01,2026,50,2
-Connecticut,09,2026,50,2
-Massachusetts,25,2026,50,2
-Nebraska,31,2026,50,2
-New Jersey,34,2026,50,2
-Rhode Island,44,2026,50,2
-Wyoming,56,2026,50,2
-Alaska,02,2026,50,1
-Hawaii,15,2026,50,1
-Louisiana,22,2026,50,1
-Oklahoma,40,2026,50,1
-Arkansas,05,2026,50,0
-Delaware,10,2026,50,0
-Iowa,19,2026,50,0
-Mississippi,28,2026,50,0
-Missouri,29,2026,50,0
-Nevada,32,2026,50,0
-New Hampshire,33,2026,50,0
+Wisconsin,55,2026,51,2409
+Pennsylvania,42,2026,51,2024
+South Carolina,45,2026,51,687
+Utah,49,2026,51,534
+New York,36,2026,51,508
+Ohio,39,2026,51,433
+Minnesota,27,2026,51,406
+Kentucky,21,2026,51,332
+Indiana,18,2026,51,315
+Virginia,51,2026,51,264
+Texas,48,2026,51,178
+Florida,12,2026,51,150
+Arizona,04,2026,51,123
+Maryland,24,2026,51,66
+California,06,2026,51,62
+Michigan,26,2026,51,61
+Oregon,41,2026,51,60
+Washington,53,2026,51,58
+Kansas,20,2026,51,40
+Colorado,08,2026,51,28
+North Carolina,37,2026,51,20
+New Mexico,35,2026,51,17
+Tennessee,47,2026,51,16
+Vermont,50,2026,51,16
+Georgia,13,2026,51,13
+Montana,30,2026,51,12
+North Dakota,38,2026,51,11
+South Dakota,46,2026,51,11
+New York City,36,2026,51,8
+West Virginia,54,2026,51,6
+Maine,23,2026,51,5
+Idaho,16,2026,51,4
+Illinois,17,2026,51,4
+Alabama,01,2026,51,2
+Connecticut,09,2026,51,2
+Massachusetts,25,2026,51,2
+Nebraska,31,2026,51,2
+New Jersey,34,2026,51,2
+Rhode Island,44,2026,51,2
+Wyoming,56,2026,51,2
+Alaska,02,2026,51,1
+Hawaii,15,2026,51,1
+Louisiana,22,2026,51,1
+Oklahoma,40,2026,51,1
+Arkansas,05,2026,51,0
+Delaware,10,2026,51,0
+Iowa,19,2026,51,0
+Mississippi,28,2026,51,0
+Missouri,29,2026,51,0
+Nevada,32,2026,51,0
+New Hampshire,33,2026,51,0
